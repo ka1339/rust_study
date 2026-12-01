@@ -10,3 +10,4 @@ rand = "0.8"
 sha2 = "0.10"
 rusqlite = { version = "0.32", features = ["bundled"] }
 eframe = "0.29"
+nusb = "0.1"
