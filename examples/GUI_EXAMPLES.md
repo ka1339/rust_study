@@ -9,5 +9,7 @@
 | Slint | `.slint` UI와 Rust 콜백 연결 | `cargo run --manifest-path examples/gui_slint/Cargo.toml` |
 | Tauri | HTML 화면에서 Rust 명령 호출 | `cargo run --manifest-path examples/gui_tauri/Cargo.toml` |
 | gtk4-rs | GTK 버튼 이벤트와 카운터 | `cargo run --manifest-path examples/gui_gtk4/Cargo.toml` |
+| GPUI | GPU 가속 카운터와 클릭 이벤트 | `cargo run --manifest-path examples/gui_gpui/Cargo.toml` |
+| Floem | 반응형 signal 기반 카운터 | `cargo run --manifest-path examples/gui_floem/Cargo.toml` |
 
-Tauri의 Windows 빌드에는 WebView2와 Visual Studio C++ Build Tools가 필요합니다. gtk4-rs를 실행하려면 GTK4 개발 라이브러리가 설치되어 있어야 하며, 특히 Windows에서는 GTK4 개발 환경 구성이 필요합니다. Linux에서 시스템 패키지 설치 방법은 배포판별 GTK4 문서를 참고하세요.
+Tauri의 Windows 빌드에는 WebView2와 Visual Studio C++ Build Tools가 필요합니다. gtk4-rs를 실행하려면 GTK4 개발 라이브러리가 설치되어 있어야 하며, 특히 Windows에서는 GTK4 개발 환경 구성이 필요합니다. Linux에서 시스템 패키지 설치 방법은 배포판별 GTK4 문서를 참고하세요. GPUI는 GPU 가속을 사용하므로 호환 가능한 그래픽 환경과 각 플랫폼의 빌드 도구가 필요합니다.
