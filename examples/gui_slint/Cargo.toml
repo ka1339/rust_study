@@ -1,0 +1,11 @@
+[package]
+name = "gui-slint-example"
+version = "0.1.0"
+edition = "2024"
+build = "build.rs"
+
+[dependencies]
+slint = "1.9"
+
+[build-dependencies]
+slint-build = "1.9"

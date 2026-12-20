@@ -1,0 +1,30 @@
+import { Button, VerticalBox } from "std-widgets.slint";
+
+export component AppWindow inherits Window {
+    title: "Slint 카운터";
+    width: 400px;
+    height: 240px;
+
+    in-out property<int> counter: 0;
+    callback increment();
+
+    VerticalBox {
+        alignment: center;
+        spacing: 12px;
+
+        Text {
+            text: "Slint UI와 Rust 로직 분리";
+            font-size: 20px;
+        }
+
+        Text {
+            text: "카운트: \{root.counter}";
+            horizontal-alignment: center;
+        }
+
+        Button {
+            text: "증가";
+            clicked => { root.increment(); }
+        }
+    }
+}

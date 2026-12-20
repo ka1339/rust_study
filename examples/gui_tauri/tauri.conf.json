@@ -1,0 +1,22 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Tauri Greeting",
+  "version": "0.1.0",
+  "identifier": "com.example.taurigreeting",
+  "build": {
+    "frontendDist": "frontend"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "title": "Tauri 인사 예제",
+        "width": 480,
+        "height": 320
+      }
+    ]
+  },
+  "bundle": {
+    "active": false
+  }
+}

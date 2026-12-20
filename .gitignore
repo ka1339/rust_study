@@ -1,3 +1,5 @@
 /target
+/examples/gui_*/target/
+/examples/gui_tauri/gen/
 /build.log
 /.vscode
